@@ -478,39 +478,6 @@ button,.apply-btn{font-family:inherit;}
 
 </style>
 
-<style>
-/* 年終兒童話劇邀請 */
-.event-invite-strip{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 2px 22px;padding:15px 17px;border:1px solid #e8ddcd;border-radius:16px;background:linear-gradient(115deg,#fffaf1,#f3f3eb);box-shadow:0 8px 22px rgba(61,48,33,.055);text-align:left;cursor:pointer;}
-.event-invite-strip .event-kicker{font-size:10px;font-weight:800;letter-spacing:.16em;color:#92714e;}
-.event-invite-strip .event-title{margin-top:3px;color:#594332;font-family:"Noto Serif TC",serif;font-size:16px;font-weight:700;letter-spacing:.04em;}
-.event-invite-strip .event-meta{margin-top:3px;color:#7d7062;font-size:12px;font-weight:500;}
-.event-invite-strip .event-arrow{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#806044;color:white;font-size:19px;}
-.event-modal-backdrop{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(39,32,25,.58);backdrop-filter:blur(5px);}
-.event-modal-backdrop.is-open{display:flex;animation:eventFade .22s ease both;}
-.event-modal{position:relative;width:min(100%,430px);max-height:calc(100vh - 36px);overflow:auto;border:1px solid rgba(255,255,255,.85);border-radius:23px;background:linear-gradient(150deg,#fffdf8 0%,#faf5eb 66%,#f0f1e9 100%);box-shadow:0 24px 80px rgba(22,17,12,.28);animation:eventRise .28s ease both;}
-.event-modal-top{padding:18px 18px 22px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(222,196,157,.35),transparent 65%);}
-.event-poster{display:block;width:100%;height:auto;max-height:230px;object-fit:cover;border-radius:15px;margin:0 auto 18px;box-shadow:0 8px 22px rgba(55,42,28,.12);}
-.event-modal-top .event-modal-kicker{margin-top:2px;}
-.event-modal-kicker{color:#97744f;font-size:11px;font-weight:800;letter-spacing:.2em;}
-.event-modal h2{margin:10px 0 8px;color:#49382b;font-family:"Noto Serif TC",serif;font-size:26px;line-height:1.45;font-weight:700;letter-spacing:.055em;}
-.event-modal-lead{color:#876747;font-size:14px;font-weight:700;letter-spacing:.04em;}
-.event-animal-row{display:flex;justify-content:center;gap:11px;margin:17px 0 0;font-size:25px;}
-.event-modal-body{padding:0 25px 25px;text-align:center;}
-.event-modal-desc{margin:0 auto 17px;max-width:330px;color:#6e6256;font-size:14px;line-height:1.9;}
-.event-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 auto 18px;max-width:340px;}
-.event-detail{padding:11px 8px;border:1px solid #e8dfd2;border-radius:12px;background:rgba(255,255,255,.68);}
-.event-detail small{display:block;color:#9a846b;font-size:10px;font-weight:800;letter-spacing:.12em;}
-.event-detail strong{display:block;margin-top:3px;color:#58432f;font-size:14px;font-weight:800;}
-.event-after{margin:0 auto 19px;color:#7b705f;font-size:13px;line-height:1.8;}
-.event-cta{display:block;width:100%;padding:13px 16px;border-radius:10px;background:#806044;color:white;text-decoration:none;font-size:14px;font-weight:800;letter-spacing:.05em;box-shadow:0 7px 17px rgba(91,65,43,.16);}
-.event-close{position:absolute;top:12px;right:13px;display:grid;place-items:center;width:34px;height:34px;border:1px solid #e8dfd2;border-radius:50%;background:rgba(255,255,255,.8);color:#786b5d;font-size:19px;cursor:pointer;}
-.event-modal-note{margin-top:10px;color:#a39788;font-size:11px;}
-@keyframes eventFade{from{opacity:0}to{opacity:1}}
-@keyframes eventRise{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
-@media(max-width:520px){.event-invite-strip{padding:13px 14px;margin-bottom:18px}.event-invite-strip .event-title{font-size:14px}.event-modal h2{font-size:23px}.event-modal-top{padding:16px 14px 18px}.event-poster{max-height:190px;border-radius:12px;margin-bottom:15px}.event-modal-body{padding:0 19px 21px}}
-@media(prefers-reduced-motion:reduce){.event-modal-backdrop.is-open,.event-modal{animation:none}}
-</style>
-
 </head>
 <body class="min-h-screen py-8 px-3 pb-24 text-gray-900">
 
@@ -534,17 +501,7 @@ button,.apply-btn{font-family:inherit;}
       <a class="hero-secondary" href="#form-container">開始選餐 →</a>
     </div>
   </section>
-
-  <button type="button" class="event-invite-strip" onclick="openEventInvite()" aria-label="查看搭伙年終兒童話劇邀請">
-    <div>
-      <div class="event-kicker">HEARTH TABLE · YEAR-END GATHERING</div>
-      <div class="event-title">🎭 12月暖心節目｜邀請你來看孩子們演戲</div>
-      <div class="event-meta">12/6（日）上午 10:00・演出後還有黏土同樂</div>
-    </div>
-    <span class="event-arrow" aria-hidden="true">›</span>
-  </button>
-
-  <div id="weekly-menu" class="text-center">
+<div id="weekly-menu" class="text-center">
     <a href="https://raw.githubusercontent.com/back324941/-Hearthtable/main/1.png?v=20260627"
        target="_blank" style="display:block;">
       <img
@@ -558,30 +515,6 @@ button,.apply-btn{font-family:inherit;}
   </div>
 </header>
 
-<!-- 年終兒童話劇邀請彈窗 -->
-<div id="event-invite-modal" class="event-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="event-modal-title" onclick="if(event.target===this)closeEventInvite()">
-  <section class="event-modal">
-    <button type="button" class="event-close" onclick="closeEventInvite()" aria-label="關閉活動邀請">×</button>
-    <div class="event-modal-top">
-      <img class="event-poster" src="./creation-story.gif" alt="12月暖心節目：神創造之宇宙一週大事兒童話劇宣傳圖" loading="eager">
-      <div class="event-modal-kicker">A LITTLE YEAR-END CELEBRATION</div>
-      <h2 id="event-modal-title">12月暖心節目<br>神創造之宇宙一週大事</h2>
-      <div class="event-modal-lead">一場由孩子們帶來的可愛話劇</div>
-      <div class="event-animal-row" aria-label="話劇中的動物角色">🐟 🐦 🦁 🐛 🦗</div>
-    </div>
-    <div class="event-modal-body">
-      <p class="event-modal-desc">年終了，我們和一群可愛的孩子們，一起籌備了這場充滿想像力的兒童話劇。誠摯邀請搭伙的家人們，帶著大朋友、小朋友一起來看戲、同樂！</p>
-      <div class="event-detail-grid">
-        <div class="event-detail"><small>DATE</small><strong>12月6日（日）</strong></div>
-        <div class="event-detail"><small>TIME</small><strong>上午 10:00</strong></div>
-        <div class="event-detail" style="grid-column:1/-1"><small>LOCATION</small><strong>台北市文山區興隆路二段153巷6弄9號1樓</strong></div>
-      </div>
-      <p class="event-after">看完話劇，還有一起動手玩的黏土小活動，<br>讓這個早晨留下更多美好回憶。</p>
-      <a class="event-cta" href="https://lin.ee/7gDyy0y" target="_blank" rel="noopener">💬 我想參加｜前往 LINE 留言「想參加」</a>
-      <div class="event-modal-note">歡迎大朋友、小朋友一起來玩</div>
-    </div>
-  </section>
-</div>
 
 <div class="fixed top-24 right-0 z-40">
 <div onclick="toggleCart(true)" class="w-20 py-8 gold-gradient border-y border-l border-white/30 flex flex-col items-center gap-2 rounded-l-[2.5rem] shadow-2xl active:scale-90 transition-all">
@@ -748,7 +681,7 @@ Mon:{
     {i:"B",n:"佃煮秋刀魚",m:200,s:120},
     {i:"C",n:"酸菜牛",m:215,s:130},
     {i:"D",n:"泡菜豬",m:195,s:120},
-    {i:"E",n:"今日煎魚",m:260,s:null}
+    {i:"E",n:"今日煎魚",m:220,s:null}
   ],
   side:[
     {i:"F",n:"茄汁燒豆皮",m:110,s:70},
@@ -756,9 +689,25 @@ Mon:{
     {i:"H",n:"蔥爆肉絲",m:110,s:70},
     {i:"I",n:"菜脯蛋",m:90,s:55}
   ],
-  soup:{n:"刈菜雞湯",m:120,s:50}
+  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
 },
 Tue:{
+  main:[
+    {i:"A",n:"咖哩燉牛肉",m:230,s:140},
+    {i:"B",n:"鱸魚排佐義式青醬",m:230,s:140},
+    {i:"C",n:"韭菜炒魷魚",m:225,s:135},
+    {i:"D",n:"豬肉壽喜燒",m:195,s:120},
+    {i:"E",n:"乾煎金鲳",m:260,s:null}
+  ],
+  side:[
+    {i:"F",n:"奶油玉米雞丁",m:120,s:75},
+    {i:"G",n:"肉末味噌燒豆腐",m:100,s:60},
+    {i:"H",n:"大黃瓜炒蝦米",m:90,s:55},
+    {i:"I",n:"吻仔魚烘蛋",m:110,s:70}
+  ],
+  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
+},
+Wed:{
   main:[
     {i:"A",n:"梅子小雞腿",m:190,s:115},
     {i:"B",n:"茄汁鮮蝦",m:235,s:145},
@@ -767,34 +716,34 @@ Tue:{
     {i:"E",n:"乾煎金鲳",m:260,s:null}
   ],
   side:[
-    {i:"F",n:"三杯皮蛋油豆腐",m:110,s:70},
-    {i:"G",n:"芹菜炒豆乾",m:90,s:55},
+    {i:"F",n:"三杯皮蛋油豆腐",m:90,s:55},
+    {i:"G",n:"蜜汁豆干",m:95,s:60},
     {i:"H",n:"櫛瓜炒杏鮑菇",m:110,s:70},
     {i:"I",n:"蝦仁炒蛋",m:125,s:75}
   ],
-  soup:{n:"刈菜雞湯",m:120,s:50}
-},
-Wed:{
-  main:[
-    {i:"A",n:"古早味滷肉",m:225,s:135},
-    {i:"B",n:"鮮蚵煎蛋",m:200,s:120},
-    {i:"C",n:"和風雞腿燉豆腐",m:200,s:120},
-    {i:"D",n:"避風塘魷魚",m:230,s:140},
-    {i:"E",n:"乾煎金鲳",m:260,s:null}
-  ],
-  side:[
-    {i:"F",n:"馬鈴薯炒肉末",m:100,s:60},
-    {i:"G",n:"芹菜炒豆乾",m:90,s:55},
-    {i:"H",n:"櫛瓜炒杏鮑菇",m:110,s:70},
-    {i:"I",n:"蝦仁炒蛋",m:125,s:75}
-  ],
-  soup:{n:"刈菜雞湯",m:120,s:50}
+  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
 },
 Thu:{
   main:[
+    {i:"A",n:"古早味滷肉",m:225,s:135},
+    {i:"B",n:"鮮蚵煎蛋",m:200,s:120},
+    {i:"C",n:"麻油雞翅",m:200,s:120},
+    {i:"D",n:"韭菜炒魷魚",m:225,s:135},
+    {i:"E",n:"今日煎魚",m:220,s:null}
+  ],
+  side:[
+    {i:"F",n:"馬鈴薯炒肉末",m:100,s:60},
+    {i:"G",n:"蜜汁豆干",m:95,s:60},
+    {i:"H",n:"櫛瓜炒杏鮑菇",m:110,s:70},
+    {i:"I",n:"蝦仁炒蛋",m:125,s:75}
+  ],
+  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
+},
+Fri:{
+  main:[
     {i:"A",n:"奶油蘋果燉肉",m:245,s:150},
-    {i:"B",n:"彩椒炒三鮮",m:220,s:135},
-    {i:"C",n:"和風雞腿燉豆腐",m:200,s:120},
+    {i:"B",n:"翡翠海鮮羹",m:235,s:145},
+    {i:"C",n:"麻油雞翅",m:200,s:120},
     {i:"D",n:"滑蛋牛肉",m:205,s:125},
     {i:"E",n:"今日煎魚",m:220,s:null}
   ],
@@ -802,25 +751,9 @@ Thu:{
     {i:"F",n:"菇菇燒蘿蔔",m:110,s:70},
     {i:"G",n:"肉末味噌燒豆腐",m:100,s:60},
     {i:"H",n:"大黃瓜炒蝦米",m:90,s:55},
-    {i:"I",n:"韭菜炒蛋",m:100,s:60}
+    {i:"I",n:"吻仔魚烘蛋",m:110,s:70}
   ],
-  soup:{n:"刈菜雞湯",m:120,s:50}
-},
-Fri:{
-  main:[
-    {i:"A",n:"咖哩燉牛肉",m:230,s:140},
-    {i:"B",n:"鱸魚排佐義式青醬",m:230,s:140},
-    {i:"C",n:"避風塘魷魚",m:230,s:140},
-    {i:"D",n:"豬肉壽喜燒",m:195,s:120},
-    {i:"E",n:"今日煎魚",m:220,s:null}
-  ],
-  side:[
-    {i:"F",n:"奶油玉米雞丁",m:120,s:75},
-    {i:"G",n:"肉末味噌燒豆腐",m:100,s:60},
-    {i:"H",n:"大黃瓜炒蝦米",m:90,s:55},
-    {i:"I",n:"韭菜炒蛋",m:100,s:60}
-  ],
-  soup:{n:"刈菜雞湯",m:120,s:50}
+  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
 }};
 
 let selections = {Mon: {}, Tue: {}, Wed: {}, Thu: {}, Fri: {}};
@@ -882,20 +815,20 @@ return type || '';
 }
 
 const vegByDay = {
-  Mon: { name: '青花菜', icon: '🥦' },
+  Mon: { name: '龍鬚菜', icon: '🥬' },
   Tue: { name: '地瓜葉', icon: '🥬' },
-  Wed: { name: '青花菜', icon: '🥦' },
+  Wed: { name: '龍鬚菜', icon: '🥬' },
   Thu: { name: '地瓜葉', icon: '🥬' },
-  Fri: { name: '青花菜', icon: '🥦' }
+  Fri: { name: '龍鬚菜', icon: '🥬' }
 };
 
 function getVegModeText(mode, day = currentDay) {
-  // 今日時蔬為每日隨機供應、且不同於青花菜與地瓜葉，因此不綁定固定菜名
-  const veg = vegByDay[day] || { name: '青花菜' };
+  // 今日時蔬為每日隨機供應、且不同於龍鬚菜與地瓜葉，因此不綁定固定菜名
+  const veg = vegByDay[day] || { name: '龍鬚菜' };
   if (mode === 'TODAY') return '今日時蔬';
   if (mode === 'TODAY_L') return '今日時蔬加大(+20)';
-  if (mode === 'BROCCOLI') return '青花菜';
-  if (mode === 'BROCCOLI_L') return '青花菜加大(+20)';
+  if (mode === 'BROCCOLI') return '龍鬚菜';
+  if (mode === 'BROCCOLI_L') return '龍鬚菜加大(+20)';
   if (mode === 'KAILAN') return '地瓜葉';
   if (mode === 'KAILAN_L') return '地瓜葉加大(+20)';
   if (mode === 'TWIN') return '雙拼(+60)';
@@ -988,15 +921,15 @@ updateTotal();
 function changeQty(id,amt) { selections[currentDay][id] = Math.max(0, (selections[currentDay][id]||0)+amt); renderMenu(); updateTotal(); }
 
 function renderVegOptions(sel) {
-const todayVeg = vegByDay[currentDay] || { name: '青花菜', icon: '🥦' };
+const todayVeg = vegByDay[currentDay] || { name: '龍鬚菜', icon: '🥬' };
 const specificVegOptions = todayVeg.name === '地瓜葉'
   ? [
       {key:'KAILAN', label:'🥬 地瓜葉'},
       {key:'KAILAN_L', label:'🥬 地瓜葉加大', price:20}
     ]
   : [
-      {key:'BROCCOLI', label:'🥦 青花菜'},
-      {key:'BROCCOLI_L', label:'🥦 青花菜加大', price:20}
+      {key:'BROCCOLI', label:'🥬 龍鬚菜'},
+      {key:'BROCCOLI_L', label:'🥬 龍鬚菜加大', price:20}
     ];
 const vegOptions = [
   {key:'TODAY', label:'🥬 今日時蔬'},
@@ -1160,7 +1093,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(小份)` : s.pkgS
 }
 
 let exchangeText = [];
-if(s.exchangeSoup) exchangeText.push("換購湯品(扣5點)");
+if(s.exchangeSoup) exchangeText.push("換購湯品(扣7點)");
 if(s.exchangeSalmon) exchangeText.push("換購鯧魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
@@ -1179,7 +1112,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(大份)` : s.pkgS
 }
 
 let exchangeText = [];
-if(s.exchangeSoup) exchangeText.push("換購湯品(扣5點)");
+if(s.exchangeSoup) exchangeText.push("換購湯品(扣7點)");
 if(s.exchangeSalmon) exchangeText.push("換購鯧魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
@@ -1308,10 +1241,10 @@ for(let day in selections) { if(selections[day].type) deliveryDays++; }
 if(deliveryDays > 0) deliveryFeeHtml = `<div class="p-4 bg-blue-50 border border-blue-100 rounded-2xl font-black text-sm text-blue-700">外送費 (${deliveryDays}天): +$${deliveryDays * 50}</div>`;
 }
 
-// 計算點數（湯品5點，鯧魚10點，白灼蝦10點）
+// 計算點數（湯品7點，鯧魚10點，白灼蝦10點）
 let totalPointsRequired = 0;
 for(let day in selections) {
-if(selections[day].exchangeSoup) totalPointsRequired += 5;
+if(selections[day].exchangeSoup) totalPointsRequired += 7;
 if(selections[day].exchangeSalmon) totalPointsRequired += 10;
 if(selections[day].exchangeCod) totalPointsRequired += 10;
 }
@@ -1693,25 +1626,6 @@ opacity:0.95;
 
 
 <script>
-function openEventInvite(){
-  const modal=document.getElementById('event-invite-modal');
-  if(!modal)return;
-  modal.classList.add('is-open');
-  document.body.style.overflow='hidden';
-}
-function closeEventInvite(){
-  const modal=document.getElementById('event-invite-modal');
-  if(!modal)return;
-  modal.classList.remove('is-open');
-  document.body.style.overflow='';
-  try{sessionStorage.setItem('hearthtable-event-invite-dismissed','1');}catch(e){}
-}
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeEventInvite();});
-window.addEventListener('load',function(){
-  let dismissed=false;
-  try{dismissed=sessionStorage.getItem('hearthtable-event-invite-dismissed')==='1';}catch(e){}
-  if(!dismissed)window.setTimeout(openEventInvite,900);
-});
 </script>
 
 </body>
