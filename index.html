@@ -677,7 +677,7 @@ button,.apply-btn{font-family:inherit;}
 🪙 會員制度：<br>
 👑 當月月初完成儲值即可享有會員資格<br>
 ✔ 購買套餐或單日單點消費滿 NT$500，可獲得 1 點<br>
-✔ 點數可換購：湯品 5 點、鮭魚 10 點、冰捲15 點<br>
+✔ 點數可換購：湯品 5 點、鯧魚 10 點<br>
 💳 儲值金與點數永久有效，不受會員資格影響
 </span>
 </p>
@@ -748,7 +748,7 @@ Mon:{
     {i:"B",n:"佃煮秋刀魚",m:200,s:120},
     {i:"C",n:"酸菜牛",m:215,s:130},
     {i:"D",n:"泡菜豬",m:195,s:120},
-    {i:"E",n:"優質鮭魚",m:260,s:null}
+    {i:"E",n:"今日煎魚",m:260,s:null}
   ],
   side:[
     {i:"F",n:"茄汁燒豆皮",m:110,s:70},
@@ -796,7 +796,7 @@ Thu:{
     {i:"B",n:"彩椒炒三鮮",m:220,s:135},
     {i:"C",n:"和風雞腿燉豆腐",m:200,s:120},
     {i:"D",n:"滑蛋牛肉",m:205,s:125},
-    {i:"E",n:"優質鮭魚",m:260,s:null}
+    {i:"E",n:"今日煎魚",m:220,s:null}
   ],
   side:[
     {i:"F",n:"菇菇燒蘿蔔",m:110,s:70},
@@ -812,7 +812,7 @@ Fri:{
     {i:"B",n:"鱸魚排佐義式青醬",m:230,s:140},
     {i:"C",n:"避風塘魷魚",m:230,s:140},
     {i:"D",n:"豬肉壽喜燒",m:195,s:120},
-    {i:"E",n:"優質鮭魚",m:260,s:null}
+    {i:"E",n:"今日煎魚",m:220,s:null}
   ],
   side:[
     {i:"F",n:"奶油玉米雞丁",m:120,s:75},
@@ -1084,7 +1084,7 @@ html += `<div class="p-5 border-4 border-emerald-600 bg-emerald-50/60 rounded-[2
                        </label>
                        <label class="flex items-center gap-3 font-bold text-lg text-emerald-900 cursor-pointer">
                            <input type="checkbox" ${sel.exchangeSalmon ? 'checked' : ''} onchange="selections['${currentDay}'].exchangeSalmon = this.checked; handleExchangeChange('salmon');" class="w-6 h-6 rounded border-gray-300 text-emerald-600 focus:ring-emerald-50">
-                           <span>換購香煎鮭魚 🐟 (扣 10 點)</span>
+                           <span>換購香煎鯧魚 🐟 (扣 10 點)</span>
                        </label>
                        <label class="flex items-center gap-3 font-bold text-lg text-emerald-900 cursor-pointer">
                            <input type="checkbox" ${sel.exchangeCod ? 'checked' : ''} onchange="selections['${currentDay}'].exchangeCod = this.checked; handleExchangeChange('cod');" class="w-6 h-6 rounded border-gray-300 text-emerald-600 focus:ring-emerald-50">
@@ -1161,7 +1161,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(小份)` : s.pkgS
 
 let exchangeText = [];
 if(s.exchangeSoup) exchangeText.push("換購湯品(扣5點)");
-if(s.exchangeSalmon) exchangeText.push("換購鮭魚(扣10點)");
+if(s.exchangeSalmon) exchangeText.push("換購鯧魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
 
@@ -1180,7 +1180,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(大份)` : s.pkgS
 
 let exchangeText = [];
 if(s.exchangeSoup) exchangeText.push("換購湯品(扣5點)");
-if(s.exchangeSalmon) exchangeText.push("換購鮭魚(扣10點)");
+if(s.exchangeSalmon) exchangeText.push("換購鯧魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
 
@@ -1308,7 +1308,7 @@ for(let day in selections) { if(selections[day].type) deliveryDays++; }
 if(deliveryDays > 0) deliveryFeeHtml = `<div class="p-4 bg-blue-50 border border-blue-100 rounded-2xl font-black text-sm text-blue-700">外送費 (${deliveryDays}天): +$${deliveryDays * 50}</div>`;
 }
 
-// 計算點數（湯品5點，鮭魚10點，白灼蝦10點）
+// 計算點數（湯品5點，鯧魚10點，白灼蝦10點）
 let totalPointsRequired = 0;
 for(let day in selections) {
 if(selections[day].exchangeSoup) totalPointsRequired += 5;
