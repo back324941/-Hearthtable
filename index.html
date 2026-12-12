@@ -501,6 +501,26 @@ button,.apply-btn{font-family:inherit;}
       <a class="hero-secondary" href="#form-container">開始選餐 →</a>
     </div>
   </section>
+  <section id="hearth-event" style="margin-top:18px;padding:22px 20px;border-radius:22px;background:linear-gradient(135deg,#fff8ec,#f8ead9);border:1px solid #ead5b9;box-shadow:0 8px 24px rgba(111,75,42,.08);color:#69482f;">
+    <div style="text-align:center;font-size:12px;font-weight:900;letter-spacing:.18em;color:#a7794e;">HEARTH TABLE · 搭伙暖心邀請</div>
+    <h2 style="margin:8px 0 6px;text-align:center;font-size:23px;font-weight:900;letter-spacing:.04em;">一起吃飯，也一起感受故事的美好</h2>
+    <p style="margin:0 0 15px;text-align:center;font-size:14px;line-height:1.8;font-weight:700;">邀請搭伙家人帶著大朋友、小朋友，一起用餐、欣賞演出，享受相聚的時光。</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:13px;">
+      <div style="padding:12px 8px;border-radius:14px;background:rgba(255,255,255,.78);text-align:center;">
+        <div style="font-size:12px;color:#9a7857;font-weight:800;">12/24（四）</div>
+        <div style="font-size:19px;font-weight:900;margin-top:3px;">19:00 用餐</div>
+      </div>
+      <div style="padding:12px 8px;border-radius:14px;background:rgba(255,255,255,.78);text-align:center;">
+        <div style="font-size:12px;color:#9a7857;font-weight:800;">精彩節目</div>
+        <div style="font-size:19px;font-weight:900;margin-top:3px;">19:50 演出</div>
+      </div>
+    </div>
+    <div style="padding:13px 14px;border-radius:14px;background:rgba(255,255,255,.68);font-size:14px;line-height:1.85;">
+      <div style="font-weight:900;">🎭 兒童話劇《宇宙的起源》</div>
+      <div style="margin-top:5px;font-weight:800;">🎁 演出後還有交換禮物環節，歡迎一起參與！</div>
+      <div style="margin-top:8px;color:#87684c;">📍 地點：台北市文山區興隆路二段153巷6弄9號1樓</div>
+    </div>
+  </section>
 <div id="weekly-menu" class="text-center">
     <a href="https://raw.githubusercontent.com/back324941/-Hearthtable/main/1.png?v=20260627"
        target="_blank" style="display:block;">
@@ -510,7 +530,7 @@ button,.apply-btn{font-family:inherit;}
         class="weekly-menu-image">
     </a>
     <div style="margin-top:12px;font-size:15px;font-weight:800;color:#7c4a2d;">
-      📅 本週完整菜單（點圖可放大）
+      📅 12/16–12/18 菜單（點圖可放大）
     </div>
   </div>
 </header>
@@ -610,7 +630,7 @@ button,.apply-btn{font-family:inherit;}
 🪙 會員制度：<br>
 👑 當月月初完成儲值即可享有會員資格<br>
 ✔ 購買套餐或單日單點消費滿 NT$500，可獲得 1 點<br>
-✔ 點數可換購：湯品 5 點、鯧魚 10 點<br>
+✔ 點數可換購：湯品 5 點、鮭魚 10 點、冰捲15 點<br>
 💳 儲值金與點數永久有效，不受會員資格影響
 </span>
 </p>
@@ -665,7 +685,7 @@ button,.apply-btn{font-family:inherit;}
 </div>
 
 <script>
-const disabledDays = ['Mon']; // 本週週一公休，週二至週五正常開放
+const disabledDays = ['Mon', 'Tue']; // 本次菜單供應 12/16-12/18（週三至週五）
 const LINE_OFFICIAL_URL = "https://lin.ee/7gDyy0y"; 
 const LINE_PAY_URL = "https://line.me/ti/p/TqORVd2VXL"; 
 const JK_TRANSFER_URL = "https://www.jkopay.com/transfer?jkoid=JKO0000000903550968"; 
@@ -681,7 +701,7 @@ Mon:{
     {i:"B",n:"佃煮秋刀魚",m:200,s:120},
     {i:"C",n:"酸菜牛",m:215,s:130},
     {i:"D",n:"泡菜豬",m:195,s:120},
-    {i:"E",n:"今日煎魚",m:220,s:null}
+    {i:"E",n:"優質鮭魚",m:260,s:null}
   ],
   side:[
     {i:"F",n:"茄汁燒豆皮",m:110,s:70},
@@ -709,55 +729,55 @@ Tue:{
 },
 Wed:{
   main:[
-    {i:"A",n:"梅子小雞腿",m:190,s:115},
-    {i:"B",n:"茄汁鮮蝦",m:235,s:145},
-    {i:"C",n:"滑蛋牛肉",m:205,s:125},
-    {i:"D",n:"豬肉壽喜燒",m:195,s:120},
-    {i:"E",n:"乾煎金鲳",m:260,s:null}
+    {i:"A",n:"馬鈴薯燉肉",m:200,s:120},
+    {i:"B",n:"韭菜炒魷魚",m:225,s:135},
+    {i:"C",n:"卡津雞腿排",m:205,s:125},
+    {i:"D",n:"牡蠣煎餅",m:200,s:120},
+    {i:"E",n:"今日煎魚",m:220,s:null}
   ],
   side:[
-    {i:"F",n:"三杯皮蛋油豆腐",m:90,s:55},
-    {i:"G",n:"蜜汁豆干",m:95,s:60},
-    {i:"H",n:"櫛瓜炒杏鮑菇",m:110,s:70},
-    {i:"I",n:"蝦仁炒蛋",m:125,s:75}
+    {i:"F",n:"金針菇吻仔魚",m:130,s:80},
+    {i:"G",n:"芹菜炒豆包",m:115,s:70},
+    {i:"H",n:"蝦仁豆腐",m:120,s:75},
+    {i:"I",n:"吻仔魚烘蛋",m:100,s:60}
   ],
-  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
+  soup:{n:"蘿蔔排骨湯",m:120,s:70}
 },
 Thu:{
   main:[
-    {i:"A",n:"古早味滷肉",m:225,s:135},
-    {i:"B",n:"鮮蚵煎蛋",m:200,s:120},
-    {i:"C",n:"麻油雞翅",m:200,s:120},
-    {i:"D",n:"韭菜炒魷魚",m:225,s:135},
+    {i:"A",n:"香菇滑雞",m:225,s:135},
+    {i:"B",n:"翡翠海鮮羹",m:235,s:145},
+    {i:"C",n:"卡津雞腿排",m:205,s:125},
+    {i:"D",n:"牡蠣煎餅",m:200,s:120},
     {i:"E",n:"今日煎魚",m:220,s:null}
   ],
   side:[
-    {i:"F",n:"馬鈴薯炒肉末",m:100,s:60},
-    {i:"G",n:"蜜汁豆干",m:95,s:60},
-    {i:"H",n:"櫛瓜炒杏鮑菇",m:110,s:70},
-    {i:"I",n:"蝦仁炒蛋",m:125,s:75}
+    {i:"F",n:"豆芽菜炒肉絲",m:95,s:60},
+    {i:"G",n:"金沙杏鮑菇",m:120,s:75},
+    {i:"H",n:"蜜汁豆干",m:95,s:60},
+    {i:"I",n:"吻仔魚烘蛋",m:100,s:60}
   ],
-  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
+  soup:{n:"蘿蔔排骨湯",m:120,s:70}
 },
 Fri:{
   main:[
-    {i:"A",n:"奶油蘋果燉肉",m:245,s:150},
-    {i:"B",n:"翡翠海鮮羹",m:235,s:145},
-    {i:"C",n:"麻油雞翅",m:200,s:120},
-    {i:"D",n:"滑蛋牛肉",m:205,s:125},
+    {i:"A",n:"番茄蒜奶豬",m:245,s:150},
+    {i:"B",n:"剝皮辣椒蛤蠣粉絲煲",m:220,s:135},
+    {i:"C",n:"卡津雞腿排",m:205,s:125},
+    {i:"D",n:"牡蠣煎餅",m:200,s:120},
     {i:"E",n:"今日煎魚",m:220,s:null}
   ],
   side:[
-    {i:"F",n:"菇菇燒蘿蔔",m:110,s:70},
-    {i:"G",n:"肉末味噌燒豆腐",m:100,s:60},
-    {i:"H",n:"大黃瓜炒蝦米",m:90,s:55},
-    {i:"I",n:"吻仔魚烘蛋",m:110,s:70}
+    {i:"F",n:"醬燒荷包蛋",m:95,s:60},
+    {i:"G",n:"芹菜炒豆包",m:115,s:70},
+    {i:"H",n:"金沙杏鮑菇",m:120,s:75},
+    {i:"I",n:"蝦仁豆腐",m:120,s:75}
   ],
-  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
+  soup:{n:"蘿蔔排骨湯",m:120,s:70}
 }};
 
 let selections = {Mon: {}, Tue: {}, Wed: {}, Thu: {}, Fri: {}};
-let currentDay = 'Tue';
+let currentDay = 'Wed';
 let pendingRecommendedUpgrade = false;
 let recommendedLargeAddons = 0;
 let recommendedSmallAddons = 0;
@@ -1017,7 +1037,7 @@ html += `<div class="p-5 border-4 border-emerald-600 bg-emerald-50/60 rounded-[2
                        </label>
                        <label class="flex items-center gap-3 font-bold text-lg text-emerald-900 cursor-pointer">
                            <input type="checkbox" ${sel.exchangeSalmon ? 'checked' : ''} onchange="selections['${currentDay}'].exchangeSalmon = this.checked; handleExchangeChange('salmon');" class="w-6 h-6 rounded border-gray-300 text-emerald-600 focus:ring-emerald-50">
-                           <span>換購香煎鯧魚 🐟 (扣 10 點)</span>
+                           <span>換購香煎鮭魚 🐟 (扣 10 點)</span>
                        </label>
                        <label class="flex items-center gap-3 font-bold text-lg text-emerald-900 cursor-pointer">
                            <input type="checkbox" ${sel.exchangeCod ? 'checked' : ''} onchange="selections['${currentDay}'].exchangeCod = this.checked; handleExchangeChange('cod');" class="w-6 h-6 rounded border-gray-300 text-emerald-600 focus:ring-emerald-50">
@@ -1094,7 +1114,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(小份)` : s.pkgS
 
 let exchangeText = [];
 if(s.exchangeSoup) exchangeText.push("換購湯品(扣7點)");
-if(s.exchangeSalmon) exchangeText.push("換購鯧魚(扣10點)");
+if(s.exchangeSalmon) exchangeText.push("換購鮭魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
 
@@ -1113,7 +1133,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(大份)` : s.pkgS
 
 let exchangeText = [];
 if(s.exchangeSoup) exchangeText.push("換購湯品(扣7點)");
-if(s.exchangeSalmon) exchangeText.push("換購鯧魚(扣10點)");
+if(s.exchangeSalmon) exchangeText.push("換購鮭魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
 
@@ -1241,7 +1261,7 @@ for(let day in selections) { if(selections[day].type) deliveryDays++; }
 if(deliveryDays > 0) deliveryFeeHtml = `<div class="p-4 bg-blue-50 border border-blue-100 rounded-2xl font-black text-sm text-blue-700">外送費 (${deliveryDays}天): +$${deliveryDays * 50}</div>`;
 }
 
-// 計算點數（湯品7點，鯧魚10點，白灼蝦10點）
+// 計算點數（湯品7點，鮭魚10點，白灼蝦10點）
 let totalPointsRequired = 0;
 for(let day in selections) {
 if(selections[day].exchangeSoup) totalPointsRequired += 7;
