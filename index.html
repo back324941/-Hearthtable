@@ -1118,7 +1118,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(小份)` : s.pkgS
 }
 
 let exchangeText = [];
-if(s.exchangeSoup) exchangeText.push("換購湯品(扣7點)");
+if(s.exchangeSoup) exchangeText.push("換購湯品(扣5點)");
 if(s.exchangeSalmon) exchangeText.push("換購鮭魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
@@ -1266,10 +1266,10 @@ for(let day in selections) { if(selections[day].type) deliveryDays++; }
 if(deliveryDays > 0) deliveryFeeHtml = `<div class="p-4 bg-blue-50 border border-blue-100 rounded-2xl font-black text-sm text-blue-700">外送費 (${deliveryDays}天): +$${deliveryDays * 50}</div>`;
 }
 
-// 計算點數（湯品7點，鮭魚10點，白灼蝦10點）
+// 計算點數（湯品5點，鮭魚10點，白灼蝦10點）
 let totalPointsRequired = 0;
 for(let day in selections) {
-if(selections[day].exchangeSoup) totalPointsRequired += 7;
+if(selections[day].exchangeSoup) totalPointsRequired += 5;
 if(selections[day].exchangeSalmon) totalPointsRequired += 10;
 if(selections[day].exchangeCod) totalPointsRequired += 10;
 }
