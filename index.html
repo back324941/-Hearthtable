@@ -1,8 +1,3 @@
-
-
-
-
-
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head> 
@@ -1137,7 +1132,7 @@ chosenSideName = targetSide ? `${targetSide.i}.${targetSide.n}(大份)` : s.pkgS
 }
 
 let exchangeText = [];
-if(s.exchangeSoup) exchangeText.push("換購湯品(扣7點)");
+if(s.exchangeSoup) exchangeText.push("換購湯品(扣5點)");
 if(s.exchangeSalmon) exchangeText.push("換購鮭魚(扣10點)");
 if(s.exchangeCod) exchangeText.push("換購白灼蝦(扣10點)");
 let exchangeStr = exchangeText.length > 0 ? ` + [點數換購: ${exchangeText.join(', ')}]` : '';
@@ -1496,7 +1491,7 @@ async function submitOrder() {
             mealCount++;
         }
 
-        if (s.exchangeSoup) totalPointsRequired += 7;
+        if (s.exchangeSoup) totalPointsRequired += 5;
         if (s.exchangeSalmon) totalPointsRequired += 10;
         if (s.exchangeCod) totalPointsRequired += 10;
     }
@@ -1655,6 +1650,3 @@ opacity:0.95;
 
 </body>
 </html>
-
-
-
