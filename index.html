@@ -685,7 +685,7 @@ button,.apply-btn{font-family:inherit;}
 </div>
 
 <script>
-const disabledDays = ['Mon', 'Tue']; // 本次菜單供應 12/16-12/18（週三至週五）
+const disabledDays = ['Fri']; // 本週供應週一至週四
 const LINE_OFFICIAL_URL = "https://lin.ee/7gDyy0y"; 
 const LINE_PAY_URL = "https://line.me/ti/p/TqORVd2VXL"; 
 const JK_TRANSFER_URL = "https://www.jkopay.com/transfer?jkoid=JKO0000000903550968"; 
@@ -697,87 +697,72 @@ return Math.ceil(val / 5) * 5;
 const menus = {
 Mon:{
   main:[
-    {i:"A",n:"奶香菠菜雞腿",m:240,s:145},
-    {i:"B",n:"佃煮秋刀魚",m:200,s:120},
-    {i:"C",n:"酸菜牛",m:215,s:130},
-    {i:"D",n:"泡菜豬",m:195,s:120},
-    {i:"E",n:"優質鮭魚",m:260,s:null}
-  ],
-  side:[
-    {i:"F",n:"茄汁燒豆皮",m:110,s:70},
-    {i:"G",n:"水蓮涼拌干絲",m:110,s:70},
-    {i:"H",n:"蔥爆肉絲",m:110,s:70},
-    {i:"I",n:"菜脯蛋",m:90,s:55}
-  ],
-  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
-},
-Tue:{
-  main:[
-    {i:"A",n:"咖哩燉牛肉",m:230,s:140},
-    {i:"B",n:"鱸魚排佐義式青醬",m:230,s:140},
-    {i:"C",n:"韭菜炒魷魚",m:225,s:135},
-    {i:"D",n:"豬肉壽喜燒",m:195,s:120},
-    {i:"E",n:"乾煎金鲳",m:260,s:null}
-  ],
-  side:[
-    {i:"F",n:"奶油玉米雞丁",m:120,s:75},
-    {i:"G",n:"肉末味噌燒豆腐",m:100,s:60},
-    {i:"H",n:"大黃瓜炒蝦米",m:90,s:55},
-    {i:"I",n:"吻仔魚烘蛋",m:110,s:70}
-  ],
-  soup:{n:"洋蔥蒜頭濃白雞湯",m:120,s:70}
-},
-Wed:{
-  main:[
     {i:"A",n:"馬鈴薯燉肉",m:200,s:120},
     {i:"B",n:"牡蠣煎餅",m:200,s:120},
-    {i:"C",n:"香菇滑雞",m:225,s:135},
-    {i:"D",n:"韭菜炒魷魚",m:225,s:135},
+    {i:"C",n:"無水豬肉咖哩",m:205,s:125},
+    {i:"D",n:"香菇滑雞",m:225,s:135},
     {i:"E",n:"今日煎魚",m:220,s:null}
   ],
   side:[
     {i:"F",n:"金針菇吻仔魚",m:130,s:80},
     {i:"G",n:"芹菜炒豆包",m:115,s:70},
-    {i:"H",n:"蝦仁豆腐",m:120,s:75},
-    {i:"I",n:"吻仔魚烘蛋",m:100,s:60}
+    {i:"H",n:"金沙杏鮑菇",m:120,s:75},
+    {i:"I",n:"玉米烘蛋",m:90,s:55}
   ],
-  soup:{n:"蘿蔔排骨湯",m:120,s:70}
+  soup:{n:"肉骨茶湯",m:120,s:70}
 },
-Thu:{
-  main:[
-    {i:"A",n:"卡津雞腿排",m:205,s:125},
-    {i:"B",n:"翡翠海鮮羹",m:235,s:145},
-    {i:"C",n:"香菇滑雞",m:225,s:135},
-    {i:"D",n:"韭菜炒魷魚",m:225,s:135},
-    {i:"E",n:"今日煎魚",m:220,s:null}
-  ],
-  side:[
-    {i:"F",n:"豆芽菜炒肉絲",m:95,s:60},
-    {i:"G",n:"金沙杏鮑菇",m:120,s:75},
-    {i:"H",n:"蜜汁豆干",m:95,s:60},
-    {i:"I",n:"吻仔魚烘蛋",m:100,s:60}
-  ],
-  soup:{n:"蘿蔔排骨湯",m:120,s:70}
-},
-Fri:{
+Tue:{
   main:[
     {i:"A",n:"番茄蒜奶豬",m:245,s:150},
     {i:"B",n:"剝皮辣椒蛤蠣粉絲煲",m:220,s:135},
-    {i:"C",n:"香菇滑雞",m:225,s:135},
-    {i:"D",n:"韭菜炒魷魚",m:225,s:135},
-    {i:"E",n:"今日煎魚",m:220,s:null}
+    {i:"C",n:"紅燒旗魚腹",m:210,s:130},
+    {i:"D",n:"彩椒炒牛肉",m:230,s:140},
+    {i:"E",n:"乾煎鯧魚",m:260,s:null}
   ],
   side:[
     {i:"F",n:"醬燒荷包蛋",m:95,s:60},
     {i:"G",n:"芹菜炒豆包",m:115,s:70},
     {i:"H",n:"金沙杏鮑菇",m:120,s:75},
-    {i:"I",n:"蝦仁豆腐",m:120,s:75}
+    {i:"I",n:"肉末炒玉米",m:100,s:60}
   ],
-  soup:{n:"蘿蔔排骨湯",m:120,s:70}
-}};
+  soup:null
+},
+Wed:{
+  main:[
+    {i:"A",n:"韓式水煮肉",m:225,s:135},
+    {i:"B",n:"咖哩鮮蝦",m:240,s:145},
+    {i:"C",n:"紅燒旗魚腹",m:210,s:130},
+    {i:"D",n:"香菇滑雞",m:225,s:135},
+    {i:"E",n:"乾煎鯧魚",m:260,s:null}
+  ],
+  side:[
+    {i:"F",n:"豆芽菜炒肉絲",m:95,s:60},
+    {i:"G",n:"豆乾炒韭菜",m:100,s:60},
+    {i:"H",n:"肉末炒玉米",m:100,s:60},
+    {i:"I",n:"波菜起司烘蛋",m:120,s:75}
+  ],
+  soup:{n:"肉骨茶湯",m:120,s:70}
+},
+Thu:{
+  main:[
+    {i:"A",n:"卡津雞腿排",m:205,s:125},
+    {i:"B",n:"糖醋鱸魚",m:225,s:135},
+    {i:"C",n:"無水豬肉咖哩",m:205,s:125},
+    {i:"D",n:"彩椒炒牛肉",m:230,s:140},
+    {i:"E",n:"今日煎魚",m:220,s:null}
+  ],
+  side:[
+    {i:"F",n:"馬上芋見泥",m:115,s:70},
+    {i:"G",n:"豆乾炒韭菜",m:100,s:60},
+    {i:"H",n:"肉末炒玉米",m:100,s:60},
+    {i:"I",n:"波菜起司烘蛋",m:120,s:75}
+  ],
+  soup:{n:"肉骨茶湯",m:120,s:70}
+}
+};
 
 let selections = {Mon: {}, Tue: {}, Wed: {}, Thu: {}, Fri: {}};
-let currentDay = 'Wed';
+let currentDay = 'Mon';
 let pendingRecommendedUpgrade = false;
 let recommendedLargeAddons = 0;
 let recommendedSmallAddons = 0;
@@ -1031,10 +1016,10 @@ html += `<div class="p-5 border-4 border-emerald-600 bg-emerald-50/60 rounded-[2
                        <span class="text-xs font-bold text-emerald-800 bg-emerald-200 px-2 py-0.5 rounded-full">限會員</span>
                    </div>
                    <div class="flex flex-col gap-3">
-                       <label class="flex items-center gap-3 font-bold text-lg text-emerald-900 cursor-pointer">
+                       ${d.soup ? `<label class="flex items-center gap-3 font-bold text-lg text-emerald-900 cursor-pointer">
                            <input type="checkbox" ${sel.exchangeSoup ? 'checked' : ''} onchange="selections['${currentDay}'].exchangeSoup = this.checked; handleExchangeChange('soup');" class="w-6 h-6 rounded border-gray-300 text-emerald-600 focus:ring-emerald-50">
                            <span>換購當日湯品 🥣 (扣 5 點)</span>
-                       </label>
+                       </label>` : ''}
                        <label class="flex items-center gap-3 font-bold text-lg text-emerald-900 cursor-pointer">
                            <input type="checkbox" ${sel.exchangeSalmon ? 'checked' : ''} onchange="selections['${currentDay}'].exchangeSalmon = this.checked; handleExchangeChange('salmon');" class="w-6 h-6 rounded border-gray-300 text-emerald-600 focus:ring-emerald-50">
                            <span>換購香煎鮭魚 🐟 (扣 10 點)</span>
@@ -1067,12 +1052,15 @@ if(sel.type){
 html += `<div class="pt-10 border-t-4 border-gray-100 space-y-8"><h3 class="text-2xl font-black text-[#a67c52]">單點加購</h3>`;
 d.main.forEach((m,i)=> html += renderAddon(`addonM-${i}`, m.i, m.n, m.m, m.s));
 d.side.forEach((s,i)=> html += renderAddon(`addonS-${i}`, s.i, s.n, s.m, s.s));
+if(d.soup) {
 html += `<div class="p-6 bg-white rounded-[2.5rem] border-4 border-gray-100 shadow-md space-y-4">
                    <div class="font-black text-2xl">S. ${d.soup.n}</div>
                    <div class="grid grid-cols-2 gap-4">
                        <div class="bg-gray-50 p-4 rounded-2xl flex justify-between items-center"><span>大 $${d.soup.m}</span><div class="v-qty-container" style="width:70px"><div onclick="changeQty('addonSoup-M',1)" class="v-qty-btn" style="height:40px">＋</div><div class="font-black">${sel['addonSoup-M']||0}</div><div onclick="changeQty('addonSoup-M',-1)" class="v-qty-btn" style="height:40px">－</div></div></div>
                        <div class="bg-gray-50 p-4 rounded-2xl flex justify-between items-center"><span>小 $${d.soup.s}</span><div class="v-qty-container" style="width:70px"><div onclick="changeQty('addonSoup-S',1)" class="v-qty-btn" style="height:40px">＋</div><div class="font-black">${sel['addonSoup-S']||0}</div><div onclick="changeQty('addonSoup-S',-1)" class="v-qty-btn" style="height:40px">－</div></div></div>
-                   </div></div></div>`;
+                   </div></div>`;
+}
+html += `</div>`;
 }
 document.getElementById('menu-content').innerHTML = html;
 }
@@ -1650,3 +1638,6 @@ opacity:0.95;
 
 </body>
 </html>
+
+
+
