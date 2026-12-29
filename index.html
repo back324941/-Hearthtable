@@ -1622,11 +1622,10 @@ opacity:0.95;
 
 
 
-<script>
-</script>
 
+
+<script>
+(function(){let ctx,gain,timer,started=false,muted=false,step=0;const chords=[[261.63,329.63,392,493.88],[220,261.63,329.63,392],[174.61,220,261.63,349.23],[196,246.94,293.66,392]];const btn=document.createElement('button');btn.textContent='🔊';btn.title='背景音樂開關';btn.setAttribute('aria-label','背景音樂開關');btn.style.cssText='position:fixed;right:16px;bottom:16px;z-index:9999;width:48px;height:48px;border-radius:50%;border:1px solid #e7c9a9;background:rgba(255,250,243,.92);box-shadow:0 4px 16px rgba(85,49,24,.18);font-size:22px;cursor:pointer';document.body.appendChild(btn);function note(f,t){const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+2.4);o.connect(g);g.connect(gain);o.start(t);o.stop(t+2.5)}function play(){if(!ctx||muted)return;const c=chords[Math.floor(step/4)%chords.length];note(c[step%4],ctx.currentTime);if(step%4===0)note(c[0]/2,ctx.currentTime);step++}function start(e){if(started||(e&&e.target===btn))return;started=true;ctx=new(window.AudioContext||window.webkitAudioContext)();gain=ctx.createGain();gain.gain.value=.12;gain.connect(ctx.destination);if(ctx.state==='suspended')ctx.resume();play();timer=setInterval(play,900)}document.addEventListener('pointerdown',start);btn.addEventListener('click',function(e){e.stopPropagation();if(!started){start();return}muted=!muted;if(gain)gain.gain.value=muted?0:.12;btn.textContent=muted?'🔇':'🔊'});})();
+</script>
 </body>
 </html>
-
-
-
