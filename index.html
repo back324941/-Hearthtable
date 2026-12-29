@@ -1518,10 +1518,12 @@ signal:controller.signal});
         console.log('後端回傳的原始資料:', res);
 
         if( !response.ok||!res||res.result !== 'success') {
+        
             if (submitBtn) {
                 submitBtn.disabled = false;
                 submitBtn.innerText = '確認預訂 ➔';
                 submitBtn.style.opacity = '1';
+            }
             
             return alert('【預訂未完成】' + NL + (res&&res.message || '未知錯誤'));
         }
