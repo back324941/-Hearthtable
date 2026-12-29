@@ -1474,10 +1474,10 @@ async function submitOrder() {
         return alert('🔑 您的訂單內含儲值扣款或點數換購項目，請輸入「儲值會員密碼」！');
     }
 
-  if(pay==='儲值扣款'&&!(window.vipBalance>=total))returnalert('儲值餘額不足，請改用其他付款方式');
-    if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.innerText = '⏳ 傳送中...';
+  if(pay==='儲值扣款'&&!(window.vipBalance>=total))return(alert('儲值餘額不足，請改用其他付款方式'));
+  if(submitBtn){
+    submitBtn.disabled=true;
+    submitBtn.innerText='⏳傳送中...';
         submitBtn.style.opacity = '0.6';
     }
 
@@ -1500,26 +1500,30 @@ async function submitOrder() {
     };
     console.log("送出資料 postData =", JSON.stringify(postData, null, 2));
 
-    try {
+controller=Reflect.construct(AbortController,[]);timer=setTimeout(()=>controller.abort(),30000);
+
+  try {
         const response = await fetch(WEB_APP_URL, {
             method: 'POST',
             mode: 'cors',
             headers: {
                 'Content-Type': 'text/plain;charset=utf-8'
             },
-            body: JSON.stringify(postData)
-        });
+            body: JSON.stringify(postData),
+signal:controller.signal});
+ 
 
         const res = await response.json();
+    clearTimeout(timer);
         console.log('後端回傳的原始資料:', res);
 
-        if (res.result !== 'success') {
+        if( !response.ok||!res||res.result !== 'success') {
             if (submitBtn) {
                 submitBtn.disabled = false;
                 submitBtn.innerText = '確認預訂 ➔';
                 submitBtn.style.opacity = '1';
-            }
-            return alert('【預訂未完成】' + NL + (res.message || '未知錯誤'));
+            
+            return alert('【預訂未完成】' + NL + (res&&res.message || '未知錯誤'));
         }
 
         let remainString = '';
