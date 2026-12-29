@@ -1128,7 +1128,7 @@ return result.join(' | ');
 window.requireVipDeduction = false;
 
 function calculateTotal() {
-let total = 0;
+let total = 0;window.dayTotals={};
 const deliveryType = document.getElementById('deliveryType').value;
 let deliveryDays = 0;
 
@@ -1210,7 +1210,7 @@ if(s["addonSoup-M"]){ dTotal += s["addonSoup-M"] * d.soup.m; has=true; }
 if(s["addonSoup-S"]){ dTotal += s["addonSoup-S"] * d.soup.s; has=true; }
 if(s.type==='NONE' && has) dTotal += 50;
 
-if(has){ total += dTotal; deliveryDays++; }
+if(has){window.dayTotals[day]=dTotal+(deliveryType==='外送'?50:0); total += dTotal; deliveryDays++; }
 }
 if(deliveryDays > 0 && deliveryType === '外送') total += deliveryDays * 50;
 return total;
@@ -1407,7 +1407,7 @@ resultDiv.innerText = `👑 認證成功！您當前的儲值金餘額為：NT$ 
 resultDiv.style.color = "#2e7d32";
 
 // ✨ 密碼查核驗證成功，解鎖後端儲值金扣款機制
-window.requireVipDeduction = true;
+window.vipBalance=Number(res.balance)||0;window.requireVipDeduction=window.vipBalance>=calculateTotal();
 } else {
 resultDiv.innerText = `❌ 查詢失敗：${res.message}`;
 resultDiv.style.color = "#c62828";
@@ -1467,12 +1467,14 @@ async function submitOrder() {
     const total = calculateTotal();
     if (total === 0) return alert('尚未選擇餐點');
 
+
     const orderDetail = buildDetailText();
 
     if ((pay === '儲值扣款' || totalPointsRequired > 0) && !vipPassword) {
         return alert('🔑 您的訂單內含儲值扣款或點數換購項目，請輸入「儲值會員密碼」！');
     }
 
+  if(pay==='儲值扣款'&&!(window.vipBalance>=total))returnalert('儲值餘額不足，請改用其他付款方式');
     if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.innerText = '⏳ 傳送中...';
@@ -1491,9 +1493,10 @@ async function submitOrder() {
         total: total,
         totalPointsRequired: totalPointsRequired,
         vipPassword: vipPassword,
-        requireVipDeduction: (pay === '儲值扣款'),
+        requireVipDeduction: (pay === '儲值扣款'&&window.vipBalance>=total),
         totalMealCount: mealCount,
-        selections: selections
+        selections: selections,
+      dayTotals:window.dayTotals||{}
     };
     console.log("送出資料 postData =", JSON.stringify(postData, null, 2));
 
@@ -1510,7 +1513,7 @@ async function submitOrder() {
         const res = await response.json();
         console.log('後端回傳的原始資料:', res);
 
-        if (res.result === 'error') {
+        if (res.result !== 'success') {
             if (submitBtn) {
                 submitBtn.disabled = false;
                 submitBtn.innerText = '確認預訂 ➔';
