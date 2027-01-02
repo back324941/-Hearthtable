@@ -500,7 +500,27 @@ button,.apply-btn{font-family:inherit;}
       <a class="hero-primary" href="#weekly-menu">看看本週菜單 ↓</a>
       <a class="hero-secondary" href="#form-container">開始選餐 →</a>
     </div>
- 
+  </section>
+  <section id="hearth-event" style="margin-top:18px;padding:22px 20px;border-radius:22px;background:linear-gradient(135deg,#fff8ec,#f8ead9);border:1px solid #ead5b9;box-shadow:0 8px 24px rgba(111,75,42,.08);color:#69482f;">
+    <div style="text-align:center;font-size:12px;font-weight:900;letter-spacing:.18em;color:#a7794e;">HEARTH TABLE · 搭伙暖心邀請</div>
+    <h2 style="margin:8px 0 6px;text-align:center;font-size:23px;font-weight:900;letter-spacing:.04em;">一起吃飯，也一起感受故事的美好</h2>
+    <p style="margin:0 0 15px;text-align:center;font-size:14px;line-height:1.8;font-weight:700;">邀請搭伙家人帶著大朋友、小朋友，一起用餐、欣賞演出，享受相聚的時光。</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:13px;">
+      <div style="padding:12px 8px;border-radius:14px;background:rgba(255,255,255,.78);text-align:center;">
+        <div style="font-size:12px;color:#9a7857;font-weight:800;">12/24（四）</div>
+        <div style="font-size:19px;font-weight:900;margin-top:3px;">19:00 用餐</div>
+      </div>
+      <div style="padding:12px 8px;border-radius:14px;background:rgba(255,255,255,.78);text-align:center;">
+        <div style="font-size:12px;color:#9a7857;font-weight:800;">精彩節目</div>
+        <div style="font-size:19px;font-weight:900;margin-top:3px;">19:50 演出</div>
+      </div>
+    </div>
+    <div style="padding:13px 14px;border-radius:14px;background:rgba(255,255,255,.68);font-size:14px;line-height:1.85;">
+      <div style="font-weight:900;">🎭 兒童話劇《宇宙的起源》</div>
+      <div style="margin-top:5px;font-weight:800;">🎁 演出後還有交換禮物環節，歡迎一起參與！</div>
+      <div style="margin-top:8px;color:#87684c;">📍 地點：台北市文山區興隆路二段153巷6弄9號1樓</div>
+    </div>
+  </section>
 <div id="weekly-menu" class="text-center">
     <a href="https://raw.githubusercontent.com/back324941/-Hearthtable/main/1.png?v=20260627"
        target="_blank" style="display:block;">
@@ -510,7 +530,7 @@ button,.apply-btn{font-family:inherit;}
         class="weekly-menu-image">
     </a>
     <div style="margin-top:12px;font-size:15px;font-weight:800;color:#7c4a2d;">
-      📅 12/28–12/31 菜單（點圖可放大）
+      📅 12/16–12/18 菜單（點圖可放大）
     </div>
   </div>
 </header>
@@ -675,70 +695,70 @@ function ceilTo5Or0(val) {
 return Math.ceil(val / 5) * 5;
 }
 const menus = {
-  Mon: {
-    main: [
-      { i: "A", n: "親子丼", m: 200, s: 120 },
-      { i: "B", n: "韓式辣炒魷魚", m: 225, s: 135 },
-      { i: "C", n: "無水豬肉咖哩", m: 205, s: 125 },
-      { i: "D", n: "彩椒炒牛肉", m: 230, s: 140 },
-      { i: "E", n: "樹子蒸魚", m: 220, s: null }
-    ],
-    side: [
-      { i: "F", n: "馬上芋見泥", m: 115, s: 70 },
-      { i: "G", n: "醬燒奶油杏鮑菇", m: 115, s: 70 },
-      { i: "H", n: "西芹炒肉絲", m: 100, s: 60 },
-      { i: "I", n: "玉米烘蛋", m: 90, s: 55 }
-    ],
-    soup: { n: "白菜蛤蠣雞湯", m: 120, s: 50 }
-  },
-  Tue: {
-    main: [
-      { i: "A", n: "三杯雞", m: 210, s: 130 },
-      { i: "B", n: "糖醋鱸魚", m: 225, s: 135 },
-      { i: "C", n: "無水豬肉咖哩", m: 205, s: 125 },
-      { i: "D", n: "彩椒炒牛肉", m: 230, s: 140 },
-      { i: "E", n: "乾煎鯧魚", m: 260, s: null }
-    ],
-    side: [
-      { i: "F", n: "泡菜豆腐煲", m: 150, s: 90 },
-      { i: "G", n: "豆乾炒韭菜", m: 100, s: 60 },
-      { i: "H", n: "肉末炒玉米", m: 100, s: 60 },
-      { i: "I", n: "波菜起司烘蛋", m: 120, s: 75 }
-    ],
-    soup: { n: "白菜蛤蠣雞湯", m: 120, s: 50 }
-  },
-  Wed: {
-    main: [
-      { i: "A", n: "安東燉雞", m: 205, s: 125 },
-      { i: "B", n: "雙鮮炒時蔬", m: 230, s: 140 },
-      { i: "C", n: "紅燒旗魚腹", m: 210, s: 130 },
-      { i: "D", n: "彩椒炒牛肉", m: 230, s: 140 },
-      { i: "E", n: "乾煎鯧魚", m: 260, s: null }
-    ],
-    side: [
-      { i: "F", n: "沙茶炒甜不辣（青椒）", m: 130, s: 80 },
-      { i: "G", n: "醬燒奶油杏鮑菇", m: 115, s: 70 },
-      { i: "H", n: "西芹炒肉絲", m: 100, s: 60 },
-      { i: "I", n: "玉米烘蛋", m: 90, s: 55 }
-    ],
-    soup: { n: "白菜蛤蠣雞湯", m: 120, s: 50 }
-  },
-  Thu: {
-    main: [
-      { i: "A", n: "韓式水煮肉", m: 225, s: 135 },
-      { i: "B", n: "咖哩鮮蝦", m: 240, s: 145 },
-      { i: "C", n: "紅燒旗魚腹", m: 210, s: 130 },
-      { i: "D", n: "三杯雞", m: 210, s: 130 },
-      { i: "E", n: "樹子蒸魚", m: 220, s: null }
-    ],
-    side: [
-      { i: "F", n: "韓式雜菜粉絲", m: 120, s: 75 },
-      { i: "G", n: "豆乾炒韭菜", m: 100, s: 60 },
-      { i: "H", n: "肉末炒玉米", m: 100, s: 60 },
-      { i: "I", n: "波菜起司烘蛋", m: 120, s: 75 }
-    ],
-    soup: { n: "白菜蛤蠣雞湯", m: 120, s: 50 }
-  }
+Mon:{
+  main:[
+    {i:"A",n:"柚香蓮藕燒雞",m:235,s:145},
+    {i:"B",n:"蔥爆蝦",m:220,s:135},
+    {i:"C",n:"香菇蒸肉",m:200,s:120},
+    {i:"D",n:"蜜汁雞翅",m:195,s:120},
+    {i:"E",n:"今日煎魚",m:220,s:null}
+  ],
+  side:[
+    {i:"F",n:"泡菜豆腐煲",m:150,s:90},
+    {i:"G",n:"金針菇炒娃娃菜",m:100,s:60},
+    {i:"H",n:"西芹炒肉絲",m:100,s:60},
+    {i:"I",n:"菜脯厚煎蛋",m:105,s:65}
+  ],
+  soup:{n:"香菇雞湯",m:120,s:50}
+},
+Tue:{
+  main:[
+    {i:"A",n:"安東燉雞",m:205,s:125},
+    {i:"B",n:"雙鮮炒時蔬",m:230,s:140},
+    {i:"C",n:"香菇蒸肉",m:200,s:120},
+    {i:"D",n:"宮保雞丁 🌶️",m:195,s:120},
+    {i:"E",n:"樹子蒸魚",m:220,s:null}
+  ],
+  side:[
+    {i:"F",n:"沙茶炒甜不辣（青椒）",m:130,s:80},
+    {i:"G",n:"醬燒奶油杏鮑菇",m:115,s:70},
+    {i:"H",n:"奶油玉米雞丁",m:120,s:75},
+    {i:"I",n:"洋蔥炒蛋",m:95,s:60}
+  ],
+  soup:{n:"香菇雞湯",m:120,s:50}
+},
+Wed:{
+  main:[
+    {i:"A",n:"親子丼",m:200,s:120},
+    {i:"B",n:"韓式辣炒魷魚 🌶️",m:225,s:135},
+    {i:"C",n:"青椒炒牛肉(絲)",m:205,s:125},
+    {i:"D",n:"蜜汁雞翅",m:195,s:120},
+    {i:"E",n:"今日煎魚",m:220,s:null}
+  ],
+  side:[
+    {i:"F",n:"糯米椒炒豆乾",m:105,s:65},
+    {i:"G",n:"醬燒奶油杏鮑菇",m:115,s:70},
+    {i:"H",n:"奶油玉米雞丁",m:120,s:75},
+    {i:"I",n:"洋蔥炒蛋",m:95,s:60}
+  ],
+  soup:{n:"香菇雞湯",m:120,s:50}
+},
+Thu:{
+  main:[
+    {i:"A",n:"紅燒獅子頭",m:230,s:140},
+    {i:"B",n:"小黃瓜炒魷魚(木耳)",m:195,s:120},
+    {i:"C",n:"青椒炒牛肉(絲)",m:205,s:125},
+    {i:"D",n:"宮保雞丁 🌶️",m:195,s:120},
+    {i:"E",n:"樹子蒸魚",m:220,s:null}
+  ],
+  side:[
+    {i:"F",n:"韓式雜菜粉絲",m:120,s:75},
+    {i:"G",n:"金針菇炒娃娃菜",m:100,s:60},
+    {i:"H",n:"西芹炒肉絲",m:100,s:60},
+    {i:"I",n:"菜脯厚煎蛋",m:105,s:65}
+  ],
+  soup:{n:"香菇雞湯",m:120,s:50}
+}
 };
 
 let selections = {Mon: {}, Tue: {}, Wed: {}, Thu: {}, Fri: {}};
@@ -1128,7 +1148,7 @@ return result.join(' | ');
 window.requireVipDeduction = false;
 
 function calculateTotal() {
-let total = 0;window.dayTotals={};
+let total = 0;
 const deliveryType = document.getElementById('deliveryType').value;
 let deliveryDays = 0;
 
@@ -1210,7 +1230,7 @@ if(s["addonSoup-M"]){ dTotal += s["addonSoup-M"] * d.soup.m; has=true; }
 if(s["addonSoup-S"]){ dTotal += s["addonSoup-S"] * d.soup.s; has=true; }
 if(s.type==='NONE' && has) dTotal += 50;
 
-if(has){window.dayTotals[day]=dTotal+(deliveryType==='外送'?50:0); total += dTotal; deliveryDays++; }
+if(has){ total += dTotal; deliveryDays++; }
 }
 if(deliveryDays > 0 && deliveryType === '外送') total += deliveryDays * 50;
 return total;
@@ -1407,7 +1427,7 @@ resultDiv.innerText = `👑 認證成功！您當前的儲值金餘額為：NT$ 
 resultDiv.style.color = "#2e7d32";
 
 // ✨ 密碼查核驗證成功，解鎖後端儲值金扣款機制
-window.vipBalance=Number(res.balance)||0;window.requireVipDeduction=window.vipBalance>=calculateTotal();
+window.requireVipDeduction = true;
 } else {
 resultDiv.innerText = `❌ 查詢失敗：${res.message}`;
 resultDiv.style.color = "#c62828";
@@ -1467,17 +1487,15 @@ async function submitOrder() {
     const total = calculateTotal();
     if (total === 0) return alert('尚未選擇餐點');
 
-
     const orderDetail = buildDetailText();
 
     if ((pay === '儲值扣款' || totalPointsRequired > 0) && !vipPassword) {
         return alert('🔑 您的訂單內含儲值扣款或點數換購項目，請輸入「儲值會員密碼」！');
     }
 
-  if(pay==='儲值扣款'&&!(window.vipBalance>=total))return(alert('儲值餘額不足，請改用其他付款方式'));
-  if(submitBtn){
-    submitBtn.disabled=true;
-    submitBtn.innerText='⏳傳送中...';
+    if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerText = '⏳ 傳送中...';
         submitBtn.style.opacity = '0.6';
     }
 
@@ -1493,39 +1511,32 @@ async function submitOrder() {
         total: total,
         totalPointsRequired: totalPointsRequired,
         vipPassword: vipPassword,
-        requireVipDeduction: (pay === '儲值扣款'&&window.vipBalance>=total),
+        requireVipDeduction: (pay === '儲值扣款'),
         totalMealCount: mealCount,
-        selections: selections,
-      dayTotals:window.dayTotals||{}
+        selections: selections
     };
     console.log("送出資料 postData =", JSON.stringify(postData, null, 2));
 
-controller=Reflect.construct(AbortController,[]);timer=setTimeout(()=>controller.abort(),30000);
-
-  try {
+    try {
         const response = await fetch(WEB_APP_URL, {
             method: 'POST',
             mode: 'cors',
             headers: {
                 'Content-Type': 'text/plain;charset=utf-8'
             },
-            body: JSON.stringify(postData),
-signal:controller.signal});
- 
+            body: JSON.stringify(postData)
+        });
 
         const res = await response.json();
-    clearTimeout(timer);
         console.log('後端回傳的原始資料:', res);
 
-        if( !response.ok||!res||res.result !== 'success') {
-        
+        if (res.result === 'error') {
             if (submitBtn) {
                 submitBtn.disabled = false;
                 submitBtn.innerText = '確認預訂 ➔';
                 submitBtn.style.opacity = '1';
             }
-            
-            return alert('【預訂未完成】' + NL + (res&&res.message || '未知錯誤'));
+            return alert('【預訂未完成】' + NL + (res.message || '未知錯誤'));
         }
 
         let remainString = '';
@@ -1622,28 +1633,8 @@ opacity:0.95;
 
 
 
-
-
 <script>
-
 </script>
+
 </body>
-
-<script>
-
-</script>
 </html>
-<script>
-
-</script>
-<script>
-</script>
-<script>
-
-</script>
-<script>
-
-</script>
-<script>
-(function(){const audio=new Audio(encodeURI('D2A41975-70BB-4115-98CE-AAE19FF18FDC-神造你和我 加前奏.m4a'));audio.loop=true;audio.volume=.35;audio.playbackRate=1.25;audio.preservesPitch=true;audio.webkitPreservesPitch=true;audio.preload='auto';let started=false;const btn=document.createElement('button');btn.textContent='🔊';btn.title='背景音樂開關';btn.setAttribute('aria-label','背景音樂開關');btn.dataset.state='off';btn.style.cssText='position:fixed;right:16px;bottom:72px;z-index:9999;width:48px;height:48px;border-radius:50%;border:1px solid #e7c9a9;background:rgba(255,250,243,.95);box-shadow:0 4px 16px rgba(85,49,24,.18);font-size:22px;cursor:pointer';document.body.appendChild(btn);async function start(e){if(e&&e.target===btn)return;if(started)return;try{audio.playbackRate=1.25;await audio.play();started=true;btn.dataset.state='playing';btn.textContent='🎵'}catch(err){}}['touchend','click','pointerdown'].forEach(function(ev){document.addEventListener(ev,start,{passive:true})});btn.addEventListener('click',async function(e){e.stopPropagation();if(!started){await start();return}audio.muted=!audio.muted;btn.dataset.state=audio.muted?'muted':'playing';btn.textContent=audio.muted?'🔇':'🎵'});})();
-</script>
